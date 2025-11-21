@@ -1,0 +1,28 @@
+@import "tailwindcss";
+:root {
+  font-family: sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+  height: 100vh;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+
+  --color-main: #f8fafc;
+  --color-primary: #357bf3;
+  --color-secondary: #1d293c;
+
+  --space-sm: 1rem;
+  --space-md: 2rem;
+  --space-lg: 3rem;
+
+  --fw-light: 300;
+  --fw-medium: 500;
+  --fw-bold: 700;
+
+  --text-sm: 0.875rem;
+  --text-md: 1rem;
+  --text-lg: 1.25rem;
+}
